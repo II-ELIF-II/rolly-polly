@@ -11,6 +11,7 @@ const diceMap: Record<string, number> = {
   d10: 10,
   d12: 12,
   d20: 20,
+  d100: 100,
 };
 
 function rollDie(sides: number): number {
@@ -31,7 +32,8 @@ export const data = new SlashCommandBuilder()
         { name: "d8", value: "d8" },
         { name: "d10", value: "d10" },
         { name: "d12", value: "d12" },
-        { name: "d20", value: "d20" }
+        { name: "d20", value: "d20" },
+        { name: "d100", value: "d100" }
       )
   );
 
